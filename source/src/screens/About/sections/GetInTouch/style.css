@@ -1,0 +1,125 @@
+.get-in-touch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 100px 10%;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+/* ----- Left Circle Image ----- */
+.image-2 {
+  position: relative;
+  flex: 1 1 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-2::before {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border: 1px solid #d8d8d8;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.mask-group {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 2;
+  position: relative;
+  transition: transform 0.5s ease;
+}
+
+.image-2:hover .mask-group {
+  transform: scale(1.03);
+}
+
+/* ----- Right Content ----- */
+.caption-2 {
+  flex: 1 1 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 500px;
+}
+
+.tittle-3 .text-wrapper-24 {
+  color: #b88e2f;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.tittle-3 .text-wrapper-25 {
+  color: #1a1a1a;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-wrapper-26 {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+/* ----- Button ----- */
+.group-wrapper {
+  background: none;
+  border: none;
+  padding: 0;
+  width: fit-content;
+}
+
+.group-7 {
+  background: #f8d24a;
+  border-radius: 6px;
+  padding: 14px 36px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.group-7:hover {
+  background: #e4b91c;
+  transform: translateY(-2px);
+}
+
+.text-wrapper-27 {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 992px) {
+  .get-in-touch {
+    flex-direction: column;
+    text-align: center;
+    gap: 60px;
+    padding: 60px 5%;
+  }
+
+  .image-2::before {
+    width: 320px;
+    height: 320px;
+  }
+
+  .mask-group {
+    width: 280px;
+    height: 280px;
+  }
+
+  .tittle-3 .text-wrapper-25 {
+    font-size: 32px;
+  }
+}

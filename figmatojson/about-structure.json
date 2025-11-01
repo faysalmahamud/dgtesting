@@ -1,0 +1,3762 @@
+{
+  "metadata": {
+    "exportedAt": "2025-09-27T10:57:41.831Z",
+    "componentName": "About",
+    "totalElements": 284,
+    "nestingDepth": 8,
+    "plugin": "Figma to JSON Exporter"
+  },
+  "designTokens": {
+    "colors": {
+      "color-rgb(255, 255, 255)": "rgb(255, 255, 255)",
+      "color-rgb(216, 189, 24)": "rgb(216, 189, 24)",
+      "color-rgb(131, 127, 116)": "rgb(131, 127, 116)",
+      "color-rgb(49, 49, 49)": "rgb(49, 49, 49)",
+      "color-rgb(41, 43, 73)": "rgb(41, 43, 73)",
+      "color-rgb(206, 215, 226)": "rgb(206, 215, 226)",
+      "color-rgb(136, 138, 160)": "rgb(136, 138, 160)",
+      "color-rgb(217, 217, 217)": "rgb(217, 217, 217)",
+      "color-rgb(234, 235, 236)": "rgb(234, 235, 236)",
+      "color-rgb(232, 232, 232)": "rgb(232, 232, 232)",
+      "color-rgb(252, 252, 252)": "rgb(252, 252, 252)",
+      "color-rgb(133, 164, 230)": "rgb(133, 164, 230)",
+      "color-rgb(92, 133, 222)": "rgb(92, 133, 222)",
+      "color-rgb(51, 103, 214)": "rgb(51, 103, 214)",
+      "color-rgb(237, 237, 237)": "rgb(237, 237, 237)"
+    },
+    "fonts": {
+      "oregon-ldo": {
+        "family": "Oregon LDO",
+        "sizes": {
+          "size-14": "14px",
+          "size-16": "16px",
+          "size-24": "24px",
+          "size-42": "42px",
+          "size-18": "18px",
+          "size-64": "64px"
+        },
+        "weights": {
+          "weight-700": "700",
+          "weight-400": "400"
+        }
+      },
+      "jost": {
+        "family": "Jost",
+        "sizes": {
+          "size-14": "14px",
+          "size-24": "24px",
+          "size-10": "10px",
+          "size-12": "12px"
+        },
+        "weights": {
+          "weight-500": "500",
+          "weight-300": "300",
+          "weight-400": "400"
+        }
+      },
+      "sf-pro-display": {
+        "family": "SF Pro Display",
+        "sizes": {
+          "size-10": "10px"
+        },
+        "weights": {
+          "weight-400": "400"
+        }
+      }
+    },
+    "spacing": {
+      "padding-top-10": "10px",
+      "padding-right-10": "10px",
+      "padding-bottom-10": "10px",
+      "padding-left-10": "10px"
+    },
+    "effects": {
+      "shadow-10-1": {
+        "x": 0,
+        "y": 1,
+        "blur": 10,
+        "color": "rgba(0, 0, 0, 0.05999999865889549)"
+      },
+      "shadow-15-6": {
+        "x": 0,
+        "y": 6,
+        "blur": 15,
+        "color": "rgba(216, 189, 24, 0.25)"
+      },
+      "shadow-30-20": {
+        "x": 0,
+        "y": 20,
+        "blur": 30,
+        "color": "rgba(122, 99, 236, 0.25)"
+      }
+    }
+  },
+  "structure": {
+    "name": "about",
+    "type": "FRAME",
+    "size": {
+      "w": 1920,
+      "h": 6193
+    },
+    "styles": {
+      "bg": "rgb(255, 255, 255)",
+      "layout": {
+        "direction": "row",
+        "gap": 0,
+        "align": {
+          "main": "start",
+          "cross": "start"
+        }
+      }
+    },
+    "children": [
+      {
+        "name": "footter",
+        "type": "GROUP",
+        "size": {
+          "w": 1920,
+          "h": 507
+        },
+        "children": [
+          {
+            "name": "rectangle-78",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 1920,
+              "h": 507
+            },
+            "styles": {
+              "bg": "rgb(216, 189, 24)"
+            }
+          },
+          {
+            "name": "bottom",
+            "type": "GROUP",
+            "size": {
+              "w": 1320,
+              "h": 33
+            },
+            "children": [
+              {
+                "name": "copyright---2025--fiurnistar-all-rights-reserved-",
+                "type": "TEXT",
+                "size": {
+                  "w": 258,
+                  "h": 15
+                },
+                "content": "Copyright © 2025. Fiurnistar All rights reserved.",
+                "styles": {
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 14,
+                    "weight": "700",
+                    "align": "left"
+                  }
+                }
+              },
+              {
+                "name": "line-7",
+                "type": "LINE",
+                "size": {
+                  "w": 1320,
+                  "h": 0
+                },
+                "styles": {
+                  "border": {
+                    "width": 1,
+                    "color": "rgb(75, 74, 74)"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "name": "top",
+            "type": "GROUP",
+            "size": {
+              "w": 1329,
+              "h": 235
+            },
+            "children": [
+              {
+                "name": "contact",
+                "type": "GROUP",
+                "size": {
+                  "w": 321,
+                  "h": 192
+                },
+                "children": [
+                  {
+                    "name": "contact",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 199,
+                      "h": 88
+                    },
+                    "children": [
+                      {
+                        "name": "mohakhali-dohs--dhaka---1212",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 199,
+                          "h": 24
+                        },
+                        "content": "Mohakhali DOHS, Dhaka - 1212",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "-880-1706-89-72-75",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 123,
+                          "h": 24
+                        },
+                        "content": "+880 1706 89 72 75",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "demo-gmail-com",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 114,
+                          "h": 24
+                        },
+                        "content": "demo@gmail.com",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "form",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 321,
+                      "h": 36
+                    },
+                    "children": [
+                      {
+                        "name": "frame-113",
+                        "type": "FRAME",
+                        "size": {
+                          "w": 35,
+                          "h": 35
+                        },
+                        "styles": {
+                          "layout": {
+                            "direction": "row",
+                            "gap": 0,
+                            "align": {
+                              "main": "start",
+                              "cross": "start"
+                            },
+                            "padding": [
+                              10,
+                              10,
+                              10,
+                              10
+                            ]
+                          }
+                        },
+                        "children": [
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 13,
+                              "h": 15
+                            },
+                            "styles": {
+                              "bg": "rgb(216, 189, 24)"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "name": "enter-your-email",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 102,
+                          "h": 24
+                        },
+                        "content": "Enter Your email",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "line-2",
+                        "type": "LINE",
+                        "size": {
+                          "w": 312,
+                          "h": 0
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(131, 127, 116)"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "sign-up-for-newsletter",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 208,
+                      "h": 17
+                    },
+                    "content": "Sign up for newsletter",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "link",
+                "type": "GROUP",
+                "size": {
+                  "w": 76,
+                  "h": 235
+                },
+                "children": [
+                  {
+                    "name": "contact-us",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 73,
+                      "h": 24
+                    },
+                    "content": "Contact Us",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "blog",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 28,
+                      "h": 24
+                    },
+                    "content": "Blog",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "shop",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 32,
+                      "h": 24
+                    },
+                    "content": "Shop",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "testimonials",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 76,
+                      "h": 24
+                    },
+                    "content": "Testimonials",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "our-team",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 64,
+                      "h": 24
+                    },
+                    "content": "Our Team",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "link",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 37,
+                      "h": 17
+                    },
+                    "content": "Link",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "explore",
+                "type": "GROUP",
+                "size": {
+                  "w": 124,
+                  "h": 155
+                },
+                "children": [
+                  {
+                    "name": "faq",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 29,
+                      "h": 24
+                    },
+                    "content": "FAQ",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "terms---conditions",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 124,
+                      "h": 24
+                    },
+                    "content": "Terms & Conditions",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "about-us",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 61,
+                      "h": 24
+                    },
+                    "content": "About Us",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "explore",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 70,
+                      "h": 17
+                    },
+                    "content": "Explore",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "text",
+                "type": "GROUP",
+                "size": {
+                  "w": 312,
+                  "h": 72
+                },
+                "children": [
+                  {
+                    "name": "rapidiously-myocardinate-cross-platform-intellectual-capital-model--appropriately-create-interactive-infrastructures",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 312,
+                      "h": 72
+                    },
+                    "content": "Rapidiously myocardinate cross-platform intellectual capital model. Appropriately create interactive infrastructures",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "logo",
+                "type": "GROUP",
+                "size": {
+                  "w": 61,
+                  "h": 50
+                },
+                "children": [
+                  {
+                    "name": "logo",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 61,
+                      "h": 50
+                    },
+                    "children": [
+                      {
+                        "name": "vector-14",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 61,
+                          "h": 16
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-21",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 3,
+                          "h": 6
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-22",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 3,
+                          "h": 6
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-15",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 61,
+                          "h": 13
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-16",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 22,
+                          "h": 29
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-17",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 22,
+                          "h": 29
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-18",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 26,
+                          "h": 10
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-19",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 22,
+                          "h": 11
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector-20",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 12,
+                          "h": 12
+                        },
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)",
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "instagram_feed",
+        "type": "GROUP",
+        "size": {
+          "w": 1320,
+          "h": 221
+        },
+        "children": [
+          {
+            "name": "01",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 220
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              }
+            ]
+          },
+          {
+            "name": "2_hover",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 221
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              },
+              {
+                "name": "rectangle-5824",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                },
+                "styles": {
+                  "bg": "rgb(41, 43, 73)"
+                }
+              },
+              {
+                "name": "group-36062",
+                "type": "GROUP",
+                "size": {
+                  "w": 63,
+                  "h": 62
+                },
+                "children": [
+                  {
+                    "name": "follow-on",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 63,
+                      "h": 22
+                    },
+                    "content": "Follow On",
+                    "styles": {
+                      "bg": "rgb(255, 255, 255)",
+                      "text": {
+                        "family": "Jost",
+                        "size": 14,
+                        "weight": "500",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "icon",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 32,
+                      "h": 32
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "styles": {
+                          "bg": "rgb(255, 255, 255)"
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 19,
+                          "h": 18
+                        },
+                        "styles": {
+                          "bg": "rgb(255, 255, 255)"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "3",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 220
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              }
+            ]
+          },
+          {
+            "name": "4",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 220
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              }
+            ]
+          },
+          {
+            "name": "5",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 220
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              }
+            ]
+          },
+          {
+            "name": "6",
+            "type": "GROUP",
+            "size": {
+              "w": 220,
+              "h": 220
+            },
+            "children": [
+              {
+                "name": "rectangle-5823",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 220,
+                  "h": 220
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "brand",
+        "type": "GROUP",
+        "size": {
+          "w": 1323,
+          "h": 125
+        },
+        "children": [
+          {
+            "name": "sponsors_5",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 146,
+              "h": 120
+            }
+          },
+          {
+            "name": "sponsors_4",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 150,
+              "h": 120
+            }
+          },
+          {
+            "name": "sponsors_3",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 139,
+              "h": 120
+            }
+          },
+          {
+            "name": "sponsors_2",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 190,
+              "h": 120
+            }
+          },
+          {
+            "name": "sponsors_1",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 143,
+              "h": 120
+            }
+          }
+        ]
+      },
+      {
+        "name": "blog",
+        "type": "GROUP",
+        "size": {
+          "w": 1321,
+          "h": 614
+        },
+        "children": [
+          {
+            "name": "news",
+            "type": "GROUP",
+            "size": {
+              "w": 1321,
+              "h": 503
+            },
+            "children": [
+              {
+                "name": "01",
+                "type": "GROUP",
+                "size": {
+                  "w": 424,
+                  "h": 503
+                },
+                "children": [
+                  {
+                    "name": "text",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 424,
+                      "h": 159
+                    },
+                    "children": [
+                      {
+                        "name": "never-ever-think-of-giving-up--winners-never-quit-and-quitters-never-win--take-all-negative-words-out---",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 424,
+                          "h": 49
+                        },
+                        "content": "Never ever think of giving up. Winners never quit and quitters never win. Take all negative words out...",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "new-season-furniture-for-hotel-and-restaurant",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 373,
+                          "h": 48
+                        },
+                        "content": "New season furniture for hotel and restaurant",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 24,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "admin",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 41,
+                          "h": 22
+                        },
+                        "content": "Admin",
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)",
+                          "text": {
+                            "family": "Jost",
+                            "size": 14,
+                            "weight": "500",
+                            "align": "center"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "rectangle-5854",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 424,
+                      "h": 312
+                    },
+                    "styles": {
+                      "radius": 10
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "2",
+                "type": "GROUP",
+                "size": {
+                  "w": 424,
+                  "h": 497
+                },
+                "children": [
+                  {
+                    "name": "rectangle-5854",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 424,
+                      "h": 312
+                    },
+                    "styles": {
+                      "radius": 10
+                    }
+                  },
+                  {
+                    "name": "text",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 424,
+                      "h": 159
+                    },
+                    "children": [
+                      {
+                        "name": "never-ever-think-of-giving-up--winners-never-quit-and-quitters-never-win--take-all-negative-words-out---",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 424,
+                          "h": 49
+                        },
+                        "content": "Never ever think of giving up. Winners never quit and quitters never win. Take all negative words out...",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "new-season-furniture-for-hotel-and-restaurant",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 373,
+                          "h": 48
+                        },
+                        "content": "New season furniture for hotel and restaurant",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 24,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "admin",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 41,
+                          "h": 22
+                        },
+                        "content": "Admin",
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)",
+                          "text": {
+                            "family": "Jost",
+                            "size": 14,
+                            "weight": "500",
+                            "align": "center"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "3",
+                "type": "GROUP",
+                "size": {
+                  "w": 425,
+                  "h": 497
+                },
+                "children": [
+                  {
+                    "name": "text",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 424,
+                      "h": 159
+                    },
+                    "children": [
+                      {
+                        "name": "never-ever-think-of-giving-up--winners-never-quit-and-quitters-never-win--take-all-negative-words-out---",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 424,
+                          "h": 49
+                        },
+                        "content": "Never ever think of giving up. Winners never quit and quitters never win. Take all negative words out...",
+                        "styles": {
+                          "bg": "rgb(131, 127, 116)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "new-season-furniture-for-hotel-and-restaurant",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 373,
+                          "h": 48
+                        },
+                        "content": "New season furniture for hotel and restaurant",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 24,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "admin",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 41,
+                          "h": 22
+                        },
+                        "content": "Admin",
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)",
+                          "text": {
+                            "family": "Jost",
+                            "size": 14,
+                            "weight": "500",
+                            "align": "center"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "rectangle-5854",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 424,
+                      "h": 312
+                    },
+                    "styles": {
+                      "radius": 10
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "current-articles-from-ecomik",
+            "type": "TEXT",
+            "size": {
+              "w": 484,
+              "h": 51
+            },
+            "content": "Current Articles From Ecomik",
+            "styles": {
+              "bg": "rgb(49, 49, 49)",
+              "text": {
+                "family": "Oregon LDO",
+                "size": 42,
+                "weight": "700",
+                "align": "center"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "testimonial",
+        "type": "GROUP",
+        "size": {
+          "w": 1920,
+          "h": 620
+        },
+        "children": [
+          {
+            "name": "rectangle-5852",
+            "type": "RECTANGLE",
+            "size": {
+              "w": 1920,
+              "h": 620
+            },
+            "styles": {
+              "bg": "rgb(206, 215, 226)"
+            }
+          },
+          {
+            "name": "group-1000002616",
+            "type": "GROUP",
+            "size": {
+              "w": 845,
+              "h": 454
+            },
+            "children": [
+              {
+                "name": "slyder",
+                "type": "GROUP",
+                "size": {
+                  "w": 24,
+                  "h": 88
+                },
+                "children": [
+                  {
+                    "name": "ellipse-6",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 16,
+                      "h": 16
+                    },
+                    "styles": {
+                      "bg": "rgb(136, 138, 160)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(105, 97, 97)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "ellipse-5",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 24,
+                      "h": 24
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)"
+                    }
+                  },
+                  {
+                    "name": "ellipse-7",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 16,
+                      "h": 16
+                    },
+                    "styles": {
+                      "bg": "rgb(136, 138, 160)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(105, 97, 97)"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "name",
+                "type": "GROUP",
+                "size": {
+                  "w": 237,
+                  "h": 17
+                },
+                "children": [
+                  {
+                    "name": "line-4",
+                    "type": "LINE",
+                    "size": {
+                      "w": 112,
+                      "h": 0
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(136, 138, 160)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "mary-jane",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 100,
+                      "h": 17
+                    },
+                    "content": "Mary Jane",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "center"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "text",
+                "type": "GROUP",
+                "size": {
+                  "w": 845,
+                  "h": 104
+                },
+                "children": [
+                  {
+                    "name": "im-very-satisfied-with-the-team-at-lawreto-attorneys--the-are-so-much-professional-and-outstanding--i-m-especially-grateful-for-my-handling-attorney--they-take-so-much-care-of-my-cases-that-i-am-so-greatful-to-them",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 845,
+                      "h": 104
+                    },
+                    "content": "Im very satisfied with the team at Lawreto Attorneys. The are so much professional and outstanding. I’m especially grateful for my handling attorney. They take so much care of my cases that i am so greatful to them",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Jost",
+                        "size": 24,
+                        "weight": "300",
+                        "align": "center"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "review",
+                "type": "GROUP",
+                "size": {
+                  "w": 122,
+                  "h": 17
+                },
+                "children": [
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 18,
+                      "h": 17
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(216, 189, 24)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 18,
+                      "h": 17
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(216, 189, 24)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 18,
+                      "h": 17
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(216, 189, 24)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 18,
+                      "h": 17
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(216, 189, 24)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 18,
+                      "h": 17
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(216, 189, 24)"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "image",
+                "type": "GROUP",
+                "size": {
+                  "w": 173,
+                  "h": 150
+                },
+                "children": [
+                  {
+                    "name": "ellipse-9",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 150,
+                      "h": 150
+                    },
+                    "styles": {
+                      "bg": "rgb(217, 217, 217)"
+                    }
+                  },
+                  {
+                    "name": "icon",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 42,
+                      "h": 40
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 19,
+                          "h": 40
+                        },
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)"
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 19,
+                          "h": 40
+                        },
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "arrow",
+            "type": "GROUP",
+            "size": {
+              "w": 1317,
+              "h": 50
+            },
+            "children": [
+              {
+                "name": "ellipse-8",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 50,
+                  "h": 50
+                },
+                "styles": {
+                  "bg": "rgb(255, 255, 255)",
+                  "shadow": {
+                    "x": 0,
+                    "y": 1,
+                    "blur": 10,
+                    "color": "rgba(0, 0, 0, 0.05999999865889549)"
+                  }
+                }
+              },
+              {
+                "name": "vector",
+                "type": "VECTOR",
+                "size": {
+                  "w": 6,
+                  "h": 12
+                },
+                "styles": {
+                  "border": {
+                    "width": 2,
+                    "color": "rgb(128, 128, 128)"
+                  }
+                }
+              },
+              {
+                "name": "ellipse-9",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 50,
+                  "h": 50
+                },
+                "styles": {
+                  "bg": "rgb(255, 255, 255)",
+                  "shadow": {
+                    "x": 0,
+                    "y": 1,
+                    "blur": 10,
+                    "color": "rgba(0, 0, 0, 0.05999999865889549)"
+                  }
+                }
+              },
+              {
+                "name": "vector",
+                "type": "VECTOR",
+                "size": {
+                  "w": 6,
+                  "h": 12
+                },
+                "styles": {
+                  "border": {
+                    "width": 2,
+                    "color": "rgb(128, 128, 128)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "secure_payments",
+        "type": "GROUP",
+        "size": {
+          "w": 1278,
+          "h": 493
+        },
+        "children": [
+          {
+            "name": "image",
+            "type": "GROUP",
+            "size": {
+              "w": 517,
+              "h": 493
+            },
+            "children": [
+              {
+                "name": "ellipse-2899",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 481,
+                  "h": 481
+                },
+                "styles": {
+                  "border": {
+                    "width": 1,
+                    "color": "rgb(136, 138, 160)"
+                  }
+                }
+              },
+              {
+                "name": "mask-group",
+                "type": "GROUP",
+                "size": {
+                  "w": 454,
+                  "h": 454
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2900",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 454,
+                      "h": 454
+                    },
+                    "styles": {
+                      "bg": "rgb(217, 217, 217)"
+                    }
+                  },
+                  {
+                    "name": "1_tb_soft_29-1",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 520,
+                      "h": 520
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "caption",
+            "type": "GROUP",
+            "size": {
+              "w": 533,
+              "h": 333
+            },
+            "children": [
+              {
+                "name": "button",
+                "type": "GROUP",
+                "size": {
+                  "w": 180,
+                  "h": 60
+                },
+                "children": [
+                  {
+                    "name": "rectangle-784",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 180,
+                      "h": 60
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "radius": 8,
+                      "shadow": {
+                        "x": 0,
+                        "y": 6,
+                        "blur": 15,
+                        "color": "rgba(216, 189, 24, 0.25)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "group-36058",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 95,
+                      "h": 13
+                    },
+                    "children": [
+                      {
+                        "name": "contact-us",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 95,
+                          "h": 13
+                        },
+                        "content": "Contact Us",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 18,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "tittle",
+                "type": "GROUP",
+                "size": {
+                  "w": 533,
+                  "h": 223
+                },
+                "children": [
+                  {
+                    "name": "publish-your-ecommerce-site-quickly-with-our-easy-to-use-store-builder--no-coding-required--migrate-your-items-from-your-point-of-sale-system-or-turn-your-instagram-feed-into-a-shopping-site-and-start-selling-fast--square-online-works-for-all-kinds-of-businesses-retail--restaurants--services-",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 533,
+                      "h": 103
+                    },
+                    "content": "Publish your eCommerce site quickly with our easy-to-use store builder— no coding required. Migrate your items from your point of sale system or turn your Instagram feed into a shopping site and start selling fast. Square Online works for all kinds of businesses—retail, restaurants, services.",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "all-kinds-of-payments-securely",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 506,
+                      "h": 51
+                    },
+                    "content": "All kinds of payments securely",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 42,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "features",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 69,
+                      "h": 13
+                    },
+                    "content": "Features",
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 18,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "get-in_touch",
+        "type": "GROUP",
+        "size": {
+          "w": 1284,
+          "h": 454
+        },
+        "children": [
+          {
+            "name": "caption",
+            "type": "GROUP",
+            "size": {
+              "w": 533,
+              "h": 325
+            },
+            "children": [
+              {
+                "name": "button",
+                "type": "GROUP",
+                "size": {
+                  "w": 180,
+                  "h": 60
+                },
+                "children": [
+                  {
+                    "name": "rectangle-784",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 180,
+                      "h": 60
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "radius": 8,
+                      "shadow": {
+                        "x": 0,
+                        "y": 6,
+                        "blur": 15,
+                        "color": "rgba(216, 189, 24, 0.25)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "group-36058",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 106,
+                      "h": 13
+                    },
+                    "children": [
+                      {
+                        "name": "get-in-touch",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 106,
+                          "h": 13
+                        },
+                        "content": "Get in Touch",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 18,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "publish-your-ecommerce-site-quickly-with-our-easy-to-use-store-builder--no-coding-required--migrate-your-items-from-your-point-of-sale-system-or-turn-your-instagram-feed-into-a-shopping-site-and-start-selling-fast--square-online-works-for-all-kinds-of-businesses-retail--restaurants--services-",
+                "type": "TEXT",
+                "size": {
+                  "w": 533,
+                  "h": 103
+                },
+                "content": "Publish your eCommerce site quickly with our easy-to-use store builder— no coding required. Migrate your items from your point of sale system or turn your Instagram feed into a shopping site and start selling fast. Square Online works for all kinds of businesses—retail, restaurants, services.",
+                "styles": {
+                  "bg": "rgb(131, 127, 116)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 16,
+                    "weight": "400",
+                    "align": "left"
+                  }
+                }
+              },
+              {
+                "name": "tittle",
+                "type": "GROUP",
+                "size": {
+                  "w": 468,
+                  "h": 88
+                },
+                "children": [
+                  {
+                    "name": "solutions-that-work-together",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 468,
+                      "h": 51
+                    },
+                    "content": "Solutions that work together",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 42,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "features",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 69,
+                      "h": 13
+                    },
+                    "content": "Features",
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 18,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "image",
+            "type": "GROUP",
+            "size": {
+              "w": 516,
+              "h": 454
+            },
+            "children": [
+              {
+                "name": "ellipse-2896",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 432,
+                  "h": 432
+                },
+                "styles": {
+                  "border": {
+                    "width": 1,
+                    "color": "rgb(136, 138, 160)"
+                  }
+                }
+              },
+              {
+                "name": "mask-group",
+                "type": "GROUP",
+                "size": {
+                  "w": 440,
+                  "h": 440
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2901",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 440,
+                      "h": 440
+                    },
+                    "styles": {
+                      "bg": "rgb(217, 217, 217)"
+                    }
+                  },
+                  {
+                    "name": "lante-czarny-aran---g--1",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 521,
+                      "h": 532
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "team",
+        "type": "GROUP",
+        "size": {
+          "w": 1370,
+          "h": 502
+        },
+        "children": [
+          {
+            "name": "team_image",
+            "type": "GROUP",
+            "size": {
+              "w": 1320,
+              "h": 360
+            },
+            "children": [
+              {
+                "name": "ellipse-18",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 270,
+                  "h": 270
+                },
+                "styles": {
+                  "bg": "rgb(217, 217, 217)"
+                }
+              },
+              {
+                "name": "ellipse-20",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 270,
+                  "h": 270
+                },
+                "styles": {
+                  "bg": "rgb(217, 217, 217)"
+                }
+              },
+              {
+                "name": "hover",
+                "type": "GROUP",
+                "size": {
+                  "w": 270,
+                  "h": 360
+                },
+                "children": [
+                  {
+                    "name": "rectangle-31",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 270,
+                      "h": 360
+                    },
+                    "styles": {
+                      "bg": "rgb(217, 217, 217)",
+                      "radius": 100
+                    }
+                  },
+                  {
+                    "name": "social",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 176,
+                      "h": 32
+                    },
+                    "children": [
+                      {
+                        "name": "facebook",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-22",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 32,
+                              "h": 32
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(234, 235, 236)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "social-facebook",
+                            "type": "GROUP",
+                            "size": {
+                              "w": 8,
+                              "h": 15
+                            },
+                            "children": [
+                              {
+                                "name": "f",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 8,
+                                  "h": 15
+                                },
+                                "styles": {
+                                  "bg": "rgb(234, 235, 236)"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "twiter",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-22",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 32,
+                              "h": 32
+                            },
+                            "styles": {
+                              "bg": "rgb(255, 255, 255)",
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(234, 235, 236)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "social-twitter",
+                            "type": "GROUP",
+                            "size": {
+                              "w": 16,
+                              "h": 15
+                            },
+                            "children": [
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 16,
+                                  "h": 15
+                                },
+                                "styles": {
+                                  "bg": "rgb(216, 189, 24)"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "instagram",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-22",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 32,
+                              "h": 32
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(234, 235, 236)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "social-instagram",
+                            "type": "GROUP",
+                            "size": {
+                              "w": 16,
+                              "h": 15
+                            },
+                            "children": [
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 16,
+                                  "h": 15
+                                },
+                                "styles": {
+                                  "bg": "rgb(234, 235, 236)"
+                                }
+                              },
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 8,
+                                  "h": 8
+                                },
+                                "styles": {
+                                  "bg": "rgb(234, 235, 236)"
+                                }
+                              },
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 2,
+                                  "h": 2
+                                },
+                                "styles": {
+                                  "bg": "rgb(234, 235, 236)"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "wathsup",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-22",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 32,
+                              "h": 32
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(234, 235, 236)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "group-28",
+                            "type": "GROUP",
+                            "size": {
+                              "w": 16,
+                              "h": 15
+                            },
+                            "children": [
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 8,
+                                  "h": 8
+                                },
+                                "styles": {
+                                  "border": {
+                                    "width": 1,
+                                    "color": "rgb(234, 235, 236)"
+                                  }
+                                }
+                              },
+                              {
+                                "name": "vector",
+                                "type": "VECTOR",
+                                "size": {
+                                  "w": 16,
+                                  "h": 15
+                                },
+                                "styles": {
+                                  "border": {
+                                    "width": 1,
+                                    "color": "rgb(234, 235, 236)"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "chief-executive",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 130,
+                      "h": 13
+                    },
+                    "content": "Chief Executive",
+                    "styles": {
+                      "bg": "rgb(232, 232, 232)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 18,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "mr--dorothy",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 116,
+                      "h": 17
+                    },
+                    "content": "Mr. Dorothy",
+                    "styles": {
+                      "bg": "rgb(252, 252, 252)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 24,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "ellipse-21",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 270,
+                  "h": 270
+                },
+                "styles": {
+                  "bg": "rgb(217, 217, 217)"
+                }
+              }
+            ]
+          },
+          {
+            "name": "tittle",
+            "type": "GROUP",
+            "size": {
+              "w": 300,
+              "h": 82
+            },
+            "children": [
+              {
+                "name": "meet-with-team",
+                "type": "TEXT",
+                "size": {
+                  "w": 300,
+                  "h": 51
+                },
+                "content": "Meet With Team",
+                "styles": {
+                  "bg": "rgb(49, 49, 49)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 42,
+                    "weight": "700",
+                    "align": "left"
+                  }
+                }
+              },
+              {
+                "name": "our-team",
+                "type": "TEXT",
+                "size": {
+                  "w": 82,
+                  "h": 13
+                },
+                "content": "Our Team",
+                "styles": {
+                  "bg": "rgb(216, 189, 24)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 18,
+                    "weight": "700",
+                    "align": "left"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "name": "arrow",
+            "type": "GROUP",
+            "size": {
+              "w": 1370,
+              "h": 50
+            },
+            "children": [
+              {
+                "name": "ellipse-8",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 50,
+                  "h": 50
+                },
+                "styles": {
+                  "bg": "rgb(255, 255, 255)",
+                  "shadow": {
+                    "x": 0,
+                    "y": 1,
+                    "blur": 10,
+                    "color": "rgba(0, 0, 0, 0.05999999865889549)"
+                  }
+                }
+              },
+              {
+                "name": "vector",
+                "type": "VECTOR",
+                "size": {
+                  "w": 6,
+                  "h": 12
+                },
+                "styles": {
+                  "border": {
+                    "width": 2,
+                    "color": "rgb(128, 128, 128)"
+                  }
+                }
+              },
+              {
+                "name": "ellipse-9",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 50,
+                  "h": 50
+                },
+                "styles": {
+                  "bg": "rgb(255, 255, 255)",
+                  "shadow": {
+                    "x": 0,
+                    "y": 1,
+                    "blur": 10,
+                    "color": "rgba(0, 0, 0, 0.05999999865889549)"
+                  }
+                }
+              },
+              {
+                "name": "vector",
+                "type": "VECTOR",
+                "size": {
+                  "w": 6,
+                  "h": 12
+                },
+                "styles": {
+                  "border": {
+                    "width": 2,
+                    "color": "rgb(128, 128, 128)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "icon_section",
+        "type": "GROUP",
+        "size": {
+          "w": 1343,
+          "h": 156
+        },
+        "children": [
+          {
+            "name": "4",
+            "type": "GROUP",
+            "size": {
+              "w": 208,
+              "h": 156
+            },
+            "children": [
+              {
+                "name": "worldwide-free-shipping",
+                "type": "TEXT",
+                "size": {
+                  "w": 208,
+                  "h": 48
+                },
+                "content": "Worldwide Free Shipping",
+                "styles": {
+                  "bg": "rgb(49, 49, 49)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 24,
+                    "weight": "700",
+                    "align": "center"
+                  }
+                }
+              },
+              {
+                "name": "group-1000002615",
+                "type": "GROUP",
+                "size": {
+                  "w": 94,
+                  "h": 80
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2895",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 80,
+                      "h": 80
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(133, 164, 230)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 42,
+                      "h": 42
+                    },
+                    "styles": {
+                      "bg": "rgb(133, 164, 230)"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "3",
+            "type": "GROUP",
+            "size": {
+              "w": 173,
+              "h": 156
+            },
+            "children": [
+              {
+                "name": "international-brands",
+                "type": "TEXT",
+                "size": {
+                  "w": 173,
+                  "h": 48
+                },
+                "content": "International Brands",
+                "styles": {
+                  "bg": "rgb(49, 49, 49)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 24,
+                    "weight": "700",
+                    "align": "center"
+                  }
+                }
+              },
+              {
+                "name": "group-1000002615",
+                "type": "GROUP",
+                "size": {
+                  "w": 96,
+                  "h": 80
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2895",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 80,
+                      "h": 80
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(133, 164, 230)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 42,
+                      "h": 42
+                    },
+                    "styles": {
+                      "bg": "rgb(133, 164, 230)"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "2",
+            "type": "GROUP",
+            "size": {
+              "w": 208,
+              "h": 156
+            },
+            "children": [
+              {
+                "name": "regulars-offers---discounts",
+                "type": "TEXT",
+                "size": {
+                  "w": 208,
+                  "h": 48
+                },
+                "content": "Regulars Offers & Discounts",
+                "styles": {
+                  "bg": "rgb(49, 49, 49)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 24,
+                    "weight": "700",
+                    "align": "center"
+                  }
+                }
+              },
+              {
+                "name": "group-1000002615",
+                "type": "GROUP",
+                "size": {
+                  "w": 96,
+                  "h": 80
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2895",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 80,
+                      "h": 80
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(133, 164, 230)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "group",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 42,
+                      "h": 42
+                    },
+                    "children": [
+                      {
+                        "name": "group",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 42,
+                          "h": 42
+                        },
+                        "children": [
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 32,
+                              "h": 9
+                            },
+                            "styles": {
+                              "bg": "rgb(92, 133, 222)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 30,
+                              "h": 2
+                            },
+                            "styles": {
+                              "bg": "rgb(51, 103, 214)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 16,
+                              "h": 19
+                            },
+                            "styles": {
+                              "bg": "rgb(133, 164, 230)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 16,
+                              "h": 19
+                            },
+                            "styles": {
+                              "bg": "rgb(133, 164, 230)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 19,
+                              "h": 12
+                            },
+                            "styles": {
+                              "bg": "rgb(133, 164, 230)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 19,
+                              "h": 12
+                            },
+                            "styles": {
+                              "bg": "rgb(133, 164, 230)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 16,
+                              "h": 3
+                            },
+                            "styles": {
+                              "bg": "rgb(51, 103, 214)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 16,
+                              "h": 3
+                            },
+                            "styles": {
+                              "bg": "rgb(51, 103, 214)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 2,
+                              "h": 33
+                            },
+                            "styles": {
+                              "bg": "rgb(51, 103, 214)"
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 6,
+                              "h": 33
+                            },
+                            "styles": {
+                              "bg": "rgb(92, 133, 222)"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "01",
+            "type": "GROUP",
+            "size": {
+              "w": 208,
+              "h": 156
+            },
+            "children": [
+              {
+                "name": "over-1-5--million-regular-customers",
+                "type": "TEXT",
+                "size": {
+                  "w": 208,
+                  "h": 48
+                },
+                "content": "Over 1.5+ Million Regular Customers",
+                "styles": {
+                  "bg": "rgb(49, 49, 49)",
+                  "text": {
+                    "family": "Oregon LDO",
+                    "size": 24,
+                    "weight": "700",
+                    "align": "center"
+                  }
+                }
+              },
+              {
+                "name": "group-1000002615",
+                "type": "GROUP",
+                "size": {
+                  "w": 96,
+                  "h": 80
+                },
+                "children": [
+                  {
+                    "name": "ellipse-2895",
+                    "type": "ELLIPSE",
+                    "size": {
+                      "w": 80,
+                      "h": 80
+                    },
+                    "styles": {
+                      "border": {
+                        "width": 1,
+                        "color": "rgb(133, 164, 230)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "vector",
+                    "type": "VECTOR",
+                    "size": {
+                      "w": 42,
+                      "h": 42
+                    },
+                    "styles": {
+                      "bg": "rgb(133, 164, 230)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "about_us",
+        "type": "GROUP",
+        "size": {
+          "w": 1320,
+          "h": 791
+        },
+        "children": [
+          {
+            "name": "image",
+            "type": "GROUP",
+            "size": {
+              "w": 646,
+              "h": 791
+            },
+            "children": [
+              {
+                "name": "ellipse-11",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 420,
+                  "h": 420
+                },
+                "styles": {
+                  "border": {
+                    "width": 3,
+                    "color": "rgb(75, 203, 249)"
+                  }
+                }
+              },
+              {
+                "name": "ellipse-12",
+                "type": "ELLIPSE",
+                "size": {
+                  "w": 264,
+                  "h": 264
+                },
+                "styles": {
+                  "border": {
+                    "width": 3,
+                    "color": "rgb(249, 164, 135)"
+                  }
+                }
+              },
+              {
+                "name": "rectangle-5826",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 536,
+                  "h": 400
+                },
+                "styles": {
+                  "radius": 10
+                }
+              },
+              {
+                "name": "rectangle-5825",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 424,
+                  "h": 400
+                },
+                "styles": {
+                  "radius": 10
+                }
+              }
+            ]
+          },
+          {
+            "name": "about",
+            "type": "GROUP",
+            "size": {
+              "w": 539,
+              "h": 592
+            },
+            "children": [
+              {
+                "name": "button",
+                "type": "GROUP",
+                "size": {
+                  "w": 180,
+                  "h": 60
+                },
+                "children": [
+                  {
+                    "name": "rectangle-784",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 180,
+                      "h": 60
+                    },
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "radius": 8,
+                      "shadow": {
+                        "x": 0,
+                        "y": 20,
+                        "blur": 30,
+                        "color": "rgba(122, 99, 236, 0.25)"
+                      }
+                    }
+                  },
+                  {
+                    "name": "group-36058",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 87,
+                      "h": 13
+                    },
+                    "children": [
+                      {
+                        "name": "shop-now",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 87,
+                          "h": 13
+                        },
+                        "content": "Shop Now",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 18,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "text",
+                "type": "GROUP",
+                "size": {
+                  "w": 539,
+                  "h": 472
+                },
+                "children": [
+                  {
+                    "name": "expand-your-reach-and-sell-more-using-seamless-integrations-with-google--instagram--facebook--and-more--built--in-seo-tools-make-it-easy-for-shoppers-to-find-your-business-on-search-engines--get-access-to-the-entire-suite-of-integrated-square-solutions-to-help-you-run-your-business--integration-between-square-online-and-all-square-point-of-sale-systems-makes-inventory-management-easy--subscribe-to-square-marketing-and-easily-send-email-promotions-to-your-customers-using-the-contact-information",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 536,
+                      "h": 168
+                    },
+                    "content": "Expand your reach and sell more using seamless integrations with Google, Instagram, Facebook, and more. Built- in SEO tools make it easy for shoppers to find your business on search engines. Get access to the entire suite of integrated Square solutions to help you run your business. Integration between Square Online and all Square point of sale systems makes inventory management easy. Subscribe to Square Marketing and easily send email promotions to your customers using the contact information",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "publish-your-ecommerce-site-quickly-with-our-easy-to-use-store-builder--no-coding-required--migrate-your-items-from-your-point-of-sale-system-or-turn-your-instagram-feed-into-a-shopping-site-and-start-selling-fast--square-online-works-for-all-kinds-of-businesses-retail--restaurants--services-without-costly-customization-or-add-ons--get-orders-to-your-customers-in-lots-of-ways-by-offering-shipping--pickup--delivery--and-even-qr-code-ordering-",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 536,
+                      "h": 144
+                    },
+                    "content": "Publish your eCommerce site quickly with our easy-to-use store builder— no coding required. Migrate your items from your point of sale system or turn your Instagram feed into a shopping site and start selling fast. Square Online works for all kinds of businesses—retail, restaurants, services without costly customization or add ons. Get orders to your customers in lots of ways by offering shipping, pickup, delivery, and even QR code ordering.",
+                    "styles": {
+                      "bg": "rgb(131, 127, 116)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "tittle",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 279,
+                      "h": 88
+                    },
+                    "children": [
+                      {
+                        "name": "about-our-story",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 279,
+                          "h": 51
+                        },
+                        "content": "About Our Story",
+                        "styles": {
+                          "bg": "rgb(41, 43, 73)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 42,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "about-us",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 79,
+                          "h": 13
+                        },
+                        "content": "About Us",
+                        "styles": {
+                          "bg": "rgb(216, 189, 24)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 18,
+                            "weight": "700",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "hero_section",
+        "type": "GROUP",
+        "size": {
+          "w": 1920,
+          "h": 462
+        },
+        "children": [
+          {
+            "name": "banner",
+            "type": "GROUP",
+            "size": {
+              "w": 1920,
+              "h": 412
+            },
+            "children": [
+              {
+                "name": "bg",
+                "type": "RECTANGLE",
+                "size": {
+                  "w": 1920,
+                  "h": 412
+                },
+                "styles": {
+                  "bg": "rgb(206, 215, 226)"
+                }
+              },
+              {
+                "name": "caption",
+                "type": "GROUP",
+                "size": {
+                  "w": 385,
+                  "h": 113
+                },
+                "children": [
+                  {
+                    "name": "bradcram",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 162,
+                      "h": 32
+                    },
+                    "children": [
+                      {
+                        "name": "home---about-us",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 114,
+                          "h": 24
+                        },
+                        "content": "Home / About Us",
+                        "styles": {
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 32,
+                          "h": 32
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(41, 43, 73)"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "about-furnistar",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 385,
+                      "h": 45
+                    },
+                    "content": "About Furnistar",
+                    "styles": {
+                      "bg": "rgb(49, 49, 49)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 64,
+                        "weight": "700",
+                        "align": "left"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "nav_bar",
+            "type": "GROUP",
+            "size": {
+              "w": 1920,
+              "h": 125
+            },
+            "children": [
+              {
+                "name": "nav_bar",
+                "type": "GROUP",
+                "size": {
+                  "w": 1369,
+                  "h": 56
+                },
+                "children": [
+                  {
+                    "name": "user",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 24,
+                      "h": 24
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 24,
+                          "h": 24
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "wishllist",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 35,
+                      "h": 28
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 24,
+                          "h": 24
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "group-36056",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 16,
+                          "h": 16
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-1",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 16,
+                              "h": 16
+                            },
+                            "styles": {
+                              "bg": "rgb(216, 189, 24)"
+                            }
+                          },
+                          {
+                            "name": "2",
+                            "type": "TEXT",
+                            "size": {
+                              "w": 6,
+                              "h": 16
+                            },
+                            "content": "2",
+                            "styles": {
+                              "bg": "rgb(49, 49, 49)",
+                              "text": {
+                                "family": "SF Pro Display",
+                                "size": 10,
+                                "weight": "400",
+                                "align": "left"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "cart",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 32,
+                      "h": 25
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 24,
+                          "h": 24
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(49, 49, 49)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "group-36055",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 16,
+                          "h": 16
+                        },
+                        "children": [
+                          {
+                            "name": "ellipse-1",
+                            "type": "ELLIPSE",
+                            "size": {
+                              "w": 16,
+                              "h": 16
+                            },
+                            "styles": {
+                              "bg": "rgb(216, 189, 24)"
+                            }
+                          },
+                          {
+                            "name": "2",
+                            "type": "TEXT",
+                            "size": {
+                              "w": 6,
+                              "h": 16
+                            },
+                            "content": "2",
+                            "styles": {
+                              "bg": "rgb(49, 49, 49)",
+                              "text": {
+                                "family": "Jost",
+                                "size": 10,
+                                "weight": "400",
+                                "align": "left"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "search",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 448,
+                      "h": 56
+                    },
+                    "children": [
+                      {
+                        "name": "rectangle-778",
+                        "type": "RECTANGLE",
+                        "size": {
+                          "w": 448,
+                          "h": 56
+                        },
+                        "styles": {
+                          "bg": "rgb(255, 255, 255)",
+                          "radius": 10
+                        }
+                      },
+                      {
+                        "name": "i-m-looking-for------",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 112,
+                          "h": 22
+                        },
+                        "content": "I’m looking for .....",
+                        "styles": {
+                          "bg": "rgb(136, 138, 160)",
+                          "text": {
+                            "family": "Jost",
+                            "size": 14,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "icon",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 18,
+                          "h": 18
+                        },
+                        "children": [
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 6,
+                              "h": 6
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(136, 138, 160)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 14,
+                              "h": 14
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 1,
+                                "color": "rgb(136, 138, 160)"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "menu",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 448,
+                      "h": 24
+                    },
+                    "children": [
+                      {
+                        "name": "home",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 40,
+                          "h": 24
+                        },
+                        "content": "Home",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "about",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 40,
+                          "h": 24
+                        },
+                        "content": "About",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "pages-",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 44,
+                          "h": 24
+                        },
+                        "content": "Pages+",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "blog-",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 36,
+                          "h": 24
+                        },
+                        "content": "Blog+",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "contact",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 52,
+                          "h": 24
+                        },
+                        "content": "Contact",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "name": "logo--1--1",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 62,
+                      "h": 53
+                    }
+                  },
+                  {
+                    "name": "burger_menu",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 32,
+                      "h": 21
+                    },
+                    "children": [
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 32,
+                          "h": 0
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(41, 43, 73)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 32,
+                          "h": 0
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(41, 43, 73)"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 32,
+                          "h": 0
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 2,
+                            "color": "rgb(41, 43, 73)"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "top_header",
+                "type": "GROUP",
+                "size": {
+                  "w": 1920,
+                  "h": 50
+                },
+                "children": [
+                  {
+                    "name": "rectangle-777",
+                    "type": "RECTANGLE",
+                    "size": {
+                      "w": 1920,
+                      "h": 50
+                    },
+                    "styles": {
+                      "bg": "rgb(237, 237, 237)"
+                    }
+                  },
+                  {
+                    "name": "curency",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 73,
+                      "h": 33
+                    },
+                    "children": [
+                      {
+                        "name": "rectangle-779",
+                        "type": "RECTANGLE",
+                        "size": {
+                          "w": 73,
+                          "h": 33
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(131, 127, 116)"
+                          },
+                          "radius": 5
+                        }
+                      },
+                      {
+                        "name": "group-36054",
+                        "type": "GROUP",
+                        "size": {
+                          "w": 48,
+                          "h": 19
+                        },
+                        "children": [
+                          {
+                            "name": "vector",
+                            "type": "VECTOR",
+                            "size": {
+                              "w": 10,
+                              "h": 6
+                            },
+                            "styles": {
+                              "border": {
+                                "width": 2,
+                                "color": "rgb(41, 43, 73)"
+                              }
+                            }
+                          },
+                          {
+                            "name": "usd",
+                            "type": "TEXT",
+                            "size": {
+                              "w": 23,
+                              "h": 19
+                            },
+                            "content": "USD",
+                            "styles": {
+                              "bg": "rgb(41, 43, 73)",
+                              "text": {
+                                "family": "Jost",
+                                "size": 12,
+                                "weight": "400",
+                                "align": "left"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "welcome-to-our-international-shop--enjoy-free-shipping-on-orders-up-to--100",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 482,
+                      "h": 24
+                    },
+                    "content": "Welcome to our international shop! Enjoy free shipping on orders up to $100",
+                    "styles": {
+                      "bg": "rgb(41, 43, 73)",
+                      "text": {
+                        "family": "Oregon LDO",
+                        "size": 16,
+                        "weight": "400",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "shop-now",
+                    "type": "TEXT",
+                    "size": {
+                      "w": 65,
+                      "h": 22
+                    },
+                    "content": "Shop Now",
+                    "styles": {
+                      "bg": "rgb(216, 189, 24)",
+                      "text": {
+                        "family": "Jost",
+                        "size": 14,
+                        "weight": "500",
+                        "align": "left"
+                      }
+                    }
+                  },
+                  {
+                    "name": "phone",
+                    "type": "GROUP",
+                    "size": {
+                      "w": 120,
+                      "h": 24
+                    },
+                    "children": [
+                      {
+                        "name": "-1-235-645-326",
+                        "type": "TEXT",
+                        "size": {
+                          "w": 94,
+                          "h": 24
+                        },
+                        "content": "+1 235 645 326",
+                        "styles": {
+                          "bg": "rgb(49, 49, 49)",
+                          "text": {
+                            "family": "Oregon LDO",
+                            "size": 16,
+                            "weight": "400",
+                            "align": "left"
+                          }
+                        }
+                      },
+                      {
+                        "name": "vector",
+                        "type": "VECTOR",
+                        "size": {
+                          "w": 18,
+                          "h": 18
+                        },
+                        "styles": {
+                          "border": {
+                            "width": 1,
+                            "color": "rgb(216, 189, 24)"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "components": 0,
+    "instances": 0,
+    "frames": 2,
+    "texts": 65,
+    "hasAutoLayout": true,
+    "hasEffects": true
+  }
+}

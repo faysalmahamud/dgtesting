@@ -1,0 +1,148 @@
+.secure-payments {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 10%;
+  background-color: #fff;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* --- Left Text Section --- */
+.caption-3 {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  max-width: 520px;
+}
+
+.text-wrapper-28 {
+  color: #b88e2f;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.text-wrapper-29 {
+  font-size: 42px;
+  color: #1a1a1a;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-wrapper-30 {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 8px;
+  max-width: 480px;
+}
+
+/* --- Contact Button --- */
+.button-2 {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 10px;
+  width: fit-content;
+}
+
+.group-8 {
+  background: #f8d24a;
+  border-radius: 6px;
+  padding: 14px 36px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.group-8:hover {
+  background: #e4b91c;
+  transform: translateY(-2px);
+}
+
+.text-wrapper-31 {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* --- Right Image Section --- */
+.image-3 {
+  position: relative;
+  flex: 1 1 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-3::before {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border: 1px solid #d8d8d8;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.mask-group-2 {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.5s ease;
+}
+
+.image-3:hover .mask-group-2 {
+  transform: scale(1.03);
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .secure-payments {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 60px;
+    padding: 60px 5%;
+  }
+
+  .caption-3 {
+    align-items: center;
+  }
+
+  .text-wrapper-29 {
+    font-size: 32px;
+  }
+
+  .image-3::before {
+    width: 320px;
+    height: 320px;
+  }
+
+  .mask-group-2 {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .text-wrapper-29 {
+    font-size: 26px;
+  }
+
+  .mask-group-2 {
+    width: 240px;
+    height: 240px;
+  }
+
+  .image-3::before {
+    width: 270px;
+    height: 270px;
+  }
+}

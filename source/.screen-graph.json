@@ -1,0 +1,446 @@
+{
+  "nodes": [
+    {
+      "id": "src/screens/Home/Home.jsx",
+      "label": "Home",
+      "routes": [
+        "/"
+      ],
+      "dataModelId": "1:4432",
+      "isRoot": true
+    },
+    {
+      "id": "src/screens/About/About.jsx",
+      "label": "About",
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "id": "src/screens/Shop/ShopScreen.jsx",
+      "label": "ShopScreen",
+      "routes": [
+        "/shop"
+      ]
+    },
+    {
+      "id": "src/screens/Shop/ShopCategoryScreen.jsx",
+      "label": "ShopCategoryScreen",
+      "routes": [
+        "/shop/category/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/Shop/ShopTagScreen.jsx",
+      "label": "ShopTagScreen",
+      "routes": [
+        "/shop/tag/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/Shop/ShopSearchScreen.jsx",
+      "label": "ShopSearchScreen",
+      "routes": [
+        "/shop/search"
+      ]
+    },
+    {
+      "id": "src/screens/BlogScreen/BlogScreen.jsx",
+      "label": "BlogScreen",
+      "routes": [
+        "/blog"
+      ]
+    },
+    {
+      "id": "src/screens/BlogScreen/BlogDetail.jsx",
+      "label": "BlogDetail",
+      "routes": [
+        "/blog/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/BlogScreen/BlogSearchScreen.jsx",
+      "label": "BlogSearchScreen",
+      "routes": [
+        "/blog/search"
+      ]
+    },
+    {
+      "id": "src/screens/BlogScreen/BlogCategoryScreen.jsx",
+      "label": "BlogCategoryScreen",
+      "routes": [
+        "/blog/category/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/ContactUs/ContactUs.jsx",
+      "label": "ContactUs",
+      "routes": [
+        "/contact"
+      ]
+    },
+    {
+      "id": "src/screens/ProductCart/ProductCart.jsx",
+      "label": "ProductCart",
+      "routes": [
+        "/cart"
+      ]
+    },
+    {
+      "id": "src/screens/Shop/ProductDetails.jsx",
+      "label": "ProductDetails",
+      "routes": [
+        "/product/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/Wishlist/Wishlist.jsx",
+      "label": "Wishlist",
+      "routes": [
+        "/wishlist"
+      ]
+    },
+    {
+      "id": "src/screens/User/User.jsx",
+      "label": "User",
+      "routes": [
+        "/user/profile"
+      ]
+    },
+    {
+      "id": "src/screens/Checkout/Checkout.jsx",
+      "label": "Checkout",
+      "routes": [
+        "/checkout"
+      ]
+    },
+    {
+      "id": "src/screens/Checkout/ThankYou.jsx",
+      "label": "ThankYou",
+      "routes": [
+        "/thank-you"
+      ]
+    },
+    {
+      "id": "src/screens/Pages/Faqs.jsx",
+      "label": "Faqs",
+      "routes": [
+        "/faqs"
+      ]
+    },
+    {
+      "id": "src/screens/Pages/Testimonials.jsx",
+      "label": "Testimonials",
+      "routes": [
+        "/testimonials"
+      ]
+    },
+    {
+      "id": "src/screens/Pages/Teams.jsx",
+      "label": "Teams",
+      "routes": [
+        "/teams"
+      ]
+    },
+    {
+      "id": "src/screens/User/pages/OrdersPage.jsx",
+      "label": "OrdersPage",
+      "routes": [
+        "/user/orders"
+      ]
+    },
+    {
+      "id": "src/screens/User/pages/OrderDetailsPage.jsx",
+      "label": "OrderDetailsPage",
+      "routes": [
+        "/user/orders/:id"
+      ]
+    },
+    {
+      "id": "src/screens/User/pages/CancellationsPage.jsx",
+      "label": "CancellationsPage",
+      "routes": [
+        "/user/cancellations"
+      ]
+    },
+    {
+      "id": "src/screens/User/pages/ReviewsPage.jsx",
+      "label": "ReviewsPage",
+      "routes": [
+        "/user/reviews"
+      ]
+    },
+    {
+      "id": "src/screens/Pages/DynamicPage.jsx",
+      "label": "DynamicPage",
+      "routes": [
+        "/:slug"
+      ]
+    },
+    {
+      "id": "src/screens/NotFound/NotFound.jsx",
+      "label": "NotFound",
+      "routes": [
+        "*"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "src/components/ProductListSection/ProductListSection.jsx:159:6-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Shop/ShopScreen.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-back\">\n        Browse All Products\n      </Link>",
+          "line": 159,
+          "endLine": 161,
+          "column": 6,
+          "endColumn": 13,
+          "sourceFile": "src/components/ProductListSection/ProductListSection.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/components/ProductListSection/ProductListSection.jsx:159:6-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Shop/ShopScreen.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-back\">\n        Browse All Products\n      </Link>",
+          "line": 159,
+          "endLine": 161,
+          "column": 6,
+          "endColumn": 13,
+          "sourceFile": "src/components/ProductListSection/ProductListSection.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/components/ProductListSection/ProductListSection.jsx:159:6-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Shop/ShopScreen.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-back\">\n        Browse All Products\n      </Link>",
+          "line": 159,
+          "endLine": 161,
+          "column": 6,
+          "endColumn": 13,
+          "sourceFile": "src/components/ProductListSection/ProductListSection.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/components/ProductListSection/ProductListSection.jsx:159:6-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Shop/ShopScreen.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-back\">\n        Browse All Products\n      </Link>",
+          "line": 159,
+          "endLine": 161,
+          "column": 6,
+          "endColumn": 13,
+          "sourceFile": "src/components/ProductListSection/ProductListSection.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/ProductCart/ProductCart.jsx:104:4-to-src/screens/Checkout/Checkout.jsx",
+      "source": "src/screens/ProductCart/ProductCart.jsx",
+      "target": "src/screens/Checkout/Checkout.jsx",
+      "data": {
+        "viaRoute": "/checkout",
+        "trigger": {
+          "element": "navigate(\"/checkout\")",
+          "line": 104,
+          "endLine": 104,
+          "column": 4,
+          "endColumn": 25,
+          "sourceFile": "src/screens/ProductCart/ProductCart.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/ProductCart/ProductCart.jsx:114:8-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/ProductCart/ProductCart.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-link\">\n          Go to Shop\n        </Link>",
+          "line": 114,
+          "endLine": 116,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src/screens/ProductCart/ProductCart.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/Shop/ProductDetails.jsx:99:10-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Shop/ProductDetails.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-link\">\n            Back to shop\n          </Link>",
+          "line": 99,
+          "endLine": 101,
+          "column": 10,
+          "endColumn": 17,
+          "sourceFile": "src/screens/Shop/ProductDetails.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/Wishlist/Wishlist.jsx:57:8-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Wishlist/Wishlist.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<a href=\"/shop\" className=\"continue-link\">Continue Shopping →</a>",
+          "line": 57,
+          "endLine": 57,
+          "column": 8,
+          "endColumn": 73,
+          "sourceFile": "src/screens/Wishlist/Wishlist.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/Wishlist/Wishlist.jsx:70:10-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Wishlist/Wishlist.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<a href=\"/shop\" className=\"continue-link\">\n            Continue Shopping →\n          </a>",
+          "line": 70,
+          "endLine": 72,
+          "column": 10,
+          "endColumn": 14,
+          "sourceFile": "src/screens/Wishlist/Wishlist.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/User/sections/Details/WishlistTab.jsx:51:8-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/User/User.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<a href=\"/shop\" className=\"continue-link\">\n          Continue Shopping →\n        </a>",
+          "line": 51,
+          "endLine": 53,
+          "column": 8,
+          "endColumn": 12,
+          "sourceFile": "src/screens/User/sections/Details/WishlistTab.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/Checkout/ThankYou.jsx:151:10-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Checkout/ThankYou.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-back-shop\">\n            🛍️ Back to Shop\n          </Link>",
+          "line": 151,
+          "endLine": 153,
+          "column": 10,
+          "endColumn": 17,
+          "sourceFile": "src/screens/Checkout/ThankYou.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/Checkout/ThankYou.jsx:194:10-to-src/screens/Shop/ShopScreen.jsx",
+      "source": "src/screens/Checkout/ThankYou.jsx",
+      "target": "src/screens/Shop/ShopScreen.jsx",
+      "data": {
+        "viaRoute": "/shop",
+        "trigger": {
+          "element": "<Link to=\"/shop\" className=\"btn-continue\">\n            Continue shopping\n          </Link>",
+          "line": 194,
+          "endLine": 196,
+          "column": 10,
+          "endColumn": 17,
+          "sourceFile": "src/screens/Checkout/ThankYou.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/User/pages/OrderDetailsPage.jsx:28:25-to-src/screens/User/pages/OrdersPage.jsx",
+      "source": "src/screens/User/pages/OrderDetailsPage.jsx",
+      "target": "src/screens/User/pages/OrdersPage.jsx",
+      "data": {
+        "viaRoute": "/user/orders",
+        "trigger": {
+          "element": "<Link to=\"/user/orders\">Go back</Link>",
+          "line": 28,
+          "endLine": 28,
+          "column": 25,
+          "endColumn": 63,
+          "sourceFile": "src/screens/User/pages/OrderDetailsPage.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/User/pages/OrderDetailsPage.jsx:61:10-to-src/screens/User/pages/OrdersPage.jsx",
+      "source": "src/screens/User/pages/OrderDetailsPage.jsx",
+      "target": "src/screens/User/pages/OrdersPage.jsx",
+      "data": {
+        "viaRoute": "/user/orders",
+        "trigger": {
+          "element": "<Link to=\"/user/orders\" className=\"continue-link\">← Back to Orders</Link>",
+          "line": 61,
+          "endLine": 61,
+          "column": 10,
+          "endColumn": 83,
+          "sourceFile": "src/screens/User/pages/OrderDetailsPage.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/NotFound/NotFound.jsx:21:58-to-src/screens/Home/Home.jsx",
+      "source": "src/screens/Pages/DynamicPage.jsx",
+      "target": "src/screens/Home/Home.jsx",
+      "data": {
+        "viaRoute": "/",
+        "trigger": {
+          "element": "navigate(\"/\")",
+          "line": 21,
+          "endLine": 21,
+          "column": 58,
+          "endColumn": 71,
+          "sourceFile": "src/screens/NotFound/NotFound.jsx"
+        }
+      }
+    },
+    {
+      "id": "src/screens/NotFound/NotFound.jsx:21:58-to-src/screens/Home/Home.jsx",
+      "source": "src/screens/NotFound/NotFound.jsx",
+      "target": "src/screens/Home/Home.jsx",
+      "data": {
+        "viaRoute": "/",
+        "trigger": {
+          "element": "navigate(\"/\")",
+          "line": 21,
+          "endLine": 21,
+          "column": 58,
+          "endColumn": 71,
+          "sourceFile": "src/screens/NotFound/NotFound.jsx"
+        }
+      }
+    }
+  ]
+}

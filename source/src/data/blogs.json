@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "New season furniture for hotel and restaurant",
+    "author": "Admin",
+    "date": "2023-05-15",
+    "excerpt": "Never ever think of giving up. Winners never quit and quitters never win. Take all negative words out...",
+    "content": "Full blog content for post 1. Here you can write paragraphs, images, etc.",
+    "image": "https://c.animaapp.com/jT4PkSMu/img/rectangle-5854-4@2x.png"
+  },
+  {
+    "id": 2,
+    "title": "Common WordPress blocks and top block builders",
+    "author": "Admin",
+    "date": "2023-06-10",
+    "excerpt": "WordPress has become more powerful with Gutenberg. Learn the top block builders in this article...",
+    "content": "Full blog content for post 2. Write more details here.",
+    "image": "https://c.animaapp.com/jT4PkSMu/img/rectangle-5854-5@2x.png"
+  },
+  {
+    "id": 3,
+    "title": "How to improve your eCommerce UX",
+    "author": "Jane Doe",
+    "date": "2023-07-01",
+    "excerpt": "Improving UX in eCommerce is key to higher conversions. Let's explore techniques...",
+    "content": "Full blog content for post 3.",
+    "image": "https://c.animaapp.com/jT4PkSMu/img/rectangle-5854-6@2x.png"
+  },
+  {
+    "id": 4,
+    "title": "Video production trends in 2024",
+    "author": "John Smith",
+    "date": "2023-08-12",
+    "excerpt": "Video is dominating content. Here are the top production trends to look for in 2024...",
+    "content": "Full blog content for post 4.",
+    "image": "https://c.animaapp.com/jT4PkSMu/img/rectangle-5854-7@2x.png"
+  },
+  {
+    "id": 5,
+    "title": "Web development best practices",
+    "author": "Admin",
+    "date": "2023-09-01",
+    "excerpt": "Learn the modern best practices in web development, from accessibility to performance.",
+    "content": "Full blog content for post 5.",
+    "image": "https://c.animaapp.com/jT4PkSMu/img/rectangle-5854-8@2x.png"
+  }
+]

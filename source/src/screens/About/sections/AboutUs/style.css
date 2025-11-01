@@ -1,0 +1,130 @@
+.about-us {
+  padding: 4rem 1rem;
+  background: #f9f9f9;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Text side */
+.about-text .subtitle {
+  font-size: 1.2rem;
+  color: #d7b600;
+  margin-bottom: 0.5rem;
+}
+
+.about-text .heading {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #222;
+}
+
+.about-text .paragraph {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1.2rem;
+}
+
+.btn-primary {
+  background: #d7b600;
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #bfa100;
+}
+
+/* Images side */
+.about-images {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-images .ellipse {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(215, 182, 0, 0.15);
+  z-index: 1;
+}
+
+.ellipse-1 {
+  width: 300px;
+  height: 300px;
+  top: 0;
+  left: 20px;
+}
+
+.ellipse-2 {
+  width: 200px;
+  height: 200px;
+  bottom: 20px;
+  right: 40px;
+}
+
+.about-images .image-main {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.about-images .image-overlay {
+  position: absolute;
+  bottom: -30px;
+  right: -40px;
+  width: 200px;
+  border-radius: 12px;
+  z-index: 3;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Responsive */
+@media (max-width: 992px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-text {
+    order: 2;
+  }
+
+  .about-images {
+    order: 1;
+    margin-bottom: 2rem;
+  }
+
+  .about-images .image-overlay {
+    bottom: -20px;
+    right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-text .heading {
+    font-size: 1.8rem;
+  }
+  .about-text .paragraph {
+    font-size: 0.95rem;
+  }
+  .about-images .image-main {
+    max-width: 250px;
+  }
+}

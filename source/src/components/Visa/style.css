@@ -1,0 +1,16 @@
+.visa {
+  height: 28px;
+  left: 956px;
+  position: relative;
+  top: 67px;
+  width: 42px;
+}
+
+.visa .image-2 {
+  height: 40.00%;
+  left: 5.00%;
+  object-fit: cover;
+  position: absolute;
+  top: 30.00%;
+  width: 90.00%;
+}

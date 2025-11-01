@@ -1,0 +1,248 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --primary: #d8bd18;
+  --text-color: #1c1c1c;
+  --bg-card: #e8e8e8;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --radius: 10px;
+  --transition: all 0.3s ease;
+}
+
+/* ---------------------------
+   Section Wrapper
+----------------------------*/
+.short-banner {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 79px;                     /* ✅ exact gap between the two boxes */
+  padding: 40px 20px;
+  max-width: 1280px;
+  margin: 300px auto 0 auto;     /* ✅ 300px space from Home Slider above */
+  height: 373px;                 /* total height */
+}
+
+/* ---------------------------
+   Banner Box (Card)
+----------------------------*/
+.banner-box {
+  position: relative;
+  width: 536px;                 /* ✅ fixed width */
+  height: 238px;                /* ✅ fixed height */
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  padding: 40px 50px;
+  transition: var(--transition);
+}
+
+.banner-box:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------------------------
+   Text Area
+----------------------------*/
+.banner-text {
+  z-index: 3;
+  position: relative;
+  max-width: 45%;
+}
+
+.banner-subtitle {
+  font-family: "Jost", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.banner-title {
+  font-family: "Jost", sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  color: var(--text-color);
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.banner-btn {
+  display: inline-block;
+  font-family: "Jost", sans-serif;
+  font-weight: 500;
+  color: var(--text-color);
+  font-size: 15px;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.banner-btn:hover {
+  color: var(--primary);
+}
+
+/* ---------------------------
+   Image Section (default)
+----------------------------*/
+.banner-image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  width: 60%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+}
+
+.banner-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: var(--transition);
+}
+
+.banner-box:hover .banner-image img {
+  transform: scale(1.03);
+}
+
+/* ---------------------------
+   LEFT Banner (Bonsai)
+----------------------------*/
+.left-banner .banner-image {
+  width: 68%;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.left-banner .banner-image img {
+  position: relative;
+  width: 284px;
+  height: auto;
+  right: -44px;
+  top: -25px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---------------------------
+   RIGHT Banner (Table)
+----------------------------*/
+.right-banner .banner-image {
+  width: 65%;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.right-banner .banner-image img {
+  position: relative;
+  width: 95%;
+  height: auto;
+  right: -20px;
+  top: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---------------------------
+   Responsive - Tablets
+----------------------------*/
+@media (max-width: 1150px) {
+  .short-banner {
+    gap: 60px;                  /* slightly reduced gap on tablets */
+    height: auto;
+    margin-top: 200px;          /* keep visual balance on smaller screens */
+  }
+
+  .banner-box {
+    width: 48%;
+    height: 238px;
+  }
+
+  .left-banner .banner-image img {
+    right: -50px;
+    top: -15px;
+    width: 115%;
+  }
+
+  .right-banner .banner-image img {
+    right: -10px;
+    width: 90%;
+  }
+}
+
+/* ---------------------------
+   Responsive - Mobile
+----------------------------*/
+@media (max-width: 768px) {
+  .short-banner {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;                 /* vertical gap for stacked layout */
+    height: auto;
+    padding: 24px 10px;
+    margin-top: 160px;         /* reduce spacing on mobile */
+  }
+
+  .banner-box {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 24px;
+  }
+
+  .banner-text {
+    max-width: 100%;
+  }
+
+  .banner-title {
+    font-size: 28px;
+  }
+
+  .banner-subtitle {
+    font-size: 15px;
+  }
+
+  .banner-btn {
+    font-size: 14px;
+  }
+
+  .banner-image {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .banner-image img {
+    position: relative !important;
+    right: 0 !important;
+    top: 0 !important;
+    width: 80% !important;
+    max-height: 200px !important;
+  }
+}
+
+/* ---------------------------
+   Small Mobile (under 480px)
+----------------------------*/
+@media (max-width: 480px) {
+  .banner-title {
+    font-size: 24px;
+  }
+  .banner-subtitle {
+    font-size: 14px;
+  }
+  .banner-btn {
+    font-size: 13px;
+  }
+}

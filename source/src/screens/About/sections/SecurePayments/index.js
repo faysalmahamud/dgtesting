@@ -1,0 +1,1 @@
+export { SecurePayments } from "./SecurePayments";

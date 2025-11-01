@@ -1,0 +1,1 @@
+export { Cetagory } from "./Cetagory";

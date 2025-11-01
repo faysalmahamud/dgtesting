@@ -1,0 +1,142 @@
+/* =========================================
+   Category Section - Matches Uploaded Design
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #e4c000; /* highlight yellow */
+  --text-color: #222;
+  --muted: #777;
+}
+
+/* Section */
+.categories {
+  width: 100%;
+  text-align: center;
+  padding: 80px 20px !important;
+  font-family: "Jost", sans-serif;
+  background: transparent;
+}
+
+.categories .section-title {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 48px;
+  color: var(--text-color);
+}
+
+/* Category Grid */
+.categories .categories-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 46px; /* equal gap like design */
+  flex-wrap: wrap;
+}
+
+/* Category Card */
+.categories .category-card {
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Circular Image */
+.categories .category-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: all 0.35s ease;
+  border: 5px solid transparent;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+/* Hover Glow (blue halo) */
+.categories .category-card:hover .category-img {
+  border: 5px solid rgba(90, 102, 255, 0.3);
+  box-shadow: 0 0 25px 6px rgba(90, 102, 255, 0.35);
+  transform: scale(1.03);
+}
+
+/* Category Name */
+.categories .category-name {
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 16px;
+  color: var(--text-color);
+  text-transform: capitalize;
+}
+
+/* Items Count Bubble */
+.categories .category-items {
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  background: #fff;
+  color: var(--text-color);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 50%;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Hover lift */
+.categories .category-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .categories {
+    padding: 60px 16px !important;
+  }
+  .categories .categories-grid {
+    gap: 30px;
+  }
+  .categories .category-card {
+    width: 160px;
+  }
+  .categories .category-img {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+@media (max-width: 700px) {
+  .categories {
+    padding: 50px 10px !important;
+  }
+  .categories .categories-grid {
+    gap: 22px;
+  }
+  .categories .category-card {
+    width: 140px;
+  }
+  .categories .category-img {
+    width: 140px;
+    height: 140px;
+  }
+  .categories .category-name {
+    font-size: 16px;
+  }
+  .categories .category-items {
+    width: 46px;
+    height: 46px;
+    font-size: 11px;
+    right: 8px;
+    top: 6px;
+  }
+}

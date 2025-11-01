@@ -1,0 +1,27 @@
+.radio-button {
+  border: 1.5px solid;
+  border-color: var(--button);
+  border-radius: 12px;
+  height: 24px;
+  left: 20px;
+  position: relative;
+  width: 24px;
+}
+
+.radio-button .ellipse-2 {
+  background-color: var(--button);
+  border-radius: 7px;
+  height: 58.33%;
+  left: 20.83%;
+  position: relative;
+  top: 20.83%;
+  width: 58.33%;
+}
+
+.radio-button.off {
+  top: 20px;
+}
+
+.radio-button.on {
+  top: 64px;
+}

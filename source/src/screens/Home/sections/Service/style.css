@@ -1,0 +1,78 @@
+.services {
+  margin: 120px auto;
+  width: 100%;
+}
+
+.services .services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.services .service-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 32px 24px;
+  background: #ffffff;
+  border: 1px solid #e0dfd8;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.services .service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.services .service-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.services .service-icon img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.services .service-text h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 6px;
+}
+
+.services .service-text p {
+  font-size: 14px;
+  color: #777;
+  margin: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .services .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .services .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services .service-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .services .service-icon {
+    margin-bottom: 12px;
+  }
+}

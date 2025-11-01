@@ -1,0 +1,26 @@
+.placebox-info {
+  background-color: var(--secondary);
+  border-radius: 4px;
+  display: flex;
+  height: 50px;
+  left: -150px;
+  position: relative;
+  top: 280px;
+  width: 330px;
+}
+
+.placebox-info .md {
+  color: var(--text-2);
+  font-family: var(--title-16px-regular-font-family);
+  font-size: var(--title-16px-regular-font-size);
+  font-style: var(--title-16px-regular-font-style);
+  font-weight: var(--title-16px-regular-font-weight);
+  height: 24px;
+  letter-spacing: var(--title-16px-regular-letter-spacing);
+  line-height: var(--title-16px-regular-line-height);
+  margin-left: 16px;
+  margin-top: 13px;
+  opacity: 0.5;
+  white-space: nowrap;
+  width: 25px;
+}

@@ -1,0 +1,1 @@
+export { IcontylPlusLight } from "./IcontylPlusLight";

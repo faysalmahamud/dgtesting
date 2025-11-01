@@ -1,0 +1,174 @@
+/* ===========================
+   Login Popup Styling
+   Matches Rectangle77 Design
+   =========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap");
+
+:root {
+  --popup-bg: #efefef; /* inner light gray background */
+  --text-color: #111;
+  --primary: #000;
+}
+
+/* ---- Overlay ---- */
+.login-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.25s ease;
+}
+
+/* ---- Popup Box ---- */
+.login-popup {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  padding: 48px 42px 40px;
+  border-radius: 20px;
+  background: var(--popup-bg);
+  box-shadow: 0 0 60px 12px rgba(0, 0, 0, 0.35);
+  font-family: "Jost", sans-serif;
+  animation: scaleIn 0.25s ease;
+  color: var(--text-color);
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---- Close Button ---- */
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: #444;
+  font-size: 26px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.close-btn:hover {
+  color: var(--primary);
+}
+
+/* ---- Title ---- */
+.login-popup h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  letter-spacing: 0.5px;
+}
+
+/* ---- Form ---- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #999;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ---- Error Text ---- */
+.error {
+  color: #c30000;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 8px;
+}
+
+/* ---- Button ---- */
+.login-btn {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.login-btn:hover {
+  background: #222;
+  transform: translateY(-2px);
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---- Extra Links ---- */
+.extra-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: var(--primary);
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.link-btn:hover {
+  color: #444;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 480px) {
+  .login-popup {
+    width: 90%;
+    padding: 36px 28px 32px;
+    border-radius: 18px;
+  }
+  .login-popup h2 {
+    font-size: 22px;
+  }
+}

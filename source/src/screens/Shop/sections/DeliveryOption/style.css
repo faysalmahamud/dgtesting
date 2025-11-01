@@ -1,0 +1,85 @@
+.delivery-option {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(34, 34, 34, 0.04);
+  margin: 20px 0;
+}
+
+.delivery-title {
+  font-size: 1.05rem;
+  color: #222;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.delivery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.delivery-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+}
+
+.delivery-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.delivery-status {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.delivery-status.available {
+  color: #0a8a3b;
+}
+
+.delivery-status.unavailable {
+  color: #d9534f;
+}
+
+.delivery-label {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.delivery-days {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.delivery-location {
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.change-btn {
+  background: transparent;
+  border: none;
+  color: #d7b600;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  margin: 0 0 4px 0;
+}
+
+@media (max-width: 900px) {
+  .delivery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .delivery-grid {
+    grid-template-columns: 1fr;
+  }
+}

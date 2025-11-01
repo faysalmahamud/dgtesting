@@ -1,0 +1,179 @@
+/* ===========================
+   Register Popup Style
+   Matches 'Create Account' Design
+   =========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap");
+
+:root {
+  --popup-bg: #f0f0f0;
+  --primary: #e4c000;
+  --text-color: #111;
+}
+
+/* ---- Overlay ---- */
+.register-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.25s ease;
+}
+
+/* ---- Popup ---- */
+.register-popup {
+  position: relative;
+  background: var(--popup-bg);
+  border-radius: 22px;
+  width: 100%;
+  max-width: 480px;
+  padding: 60px 48px 46px;
+  box-shadow: 0 0 80px rgba(0, 0, 0, 0.35);
+  font-family: "Jost", sans-serif;
+  animation: scaleIn 0.25s ease;
+  color: var(--text-color);
+}
+
+/* Animations */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---- Close Button ---- */
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: #444;
+  font-size: 26px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.close-btn:hover {
+  color: var(--primary);
+}
+
+/* ---- Title ---- */
+.register-popup h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 34px;
+  letter-spacing: 0.3px;
+}
+
+/* ---- Form ---- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #999;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ---- Error Text ---- */
+.error {
+  color: #c30000;
+  font-size: 13px;
+  margin-top: -8px;
+}
+
+/* ---- Register Button ---- */
+.register-btn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: none;
+  background: var(--primary);
+  color: #000;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.register-btn:hover {
+  background: #d4b100;
+  transform: translateY(-2px);
+}
+
+.register-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---- Extra Links ---- */
+.extra-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: var(--text-color);
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.link-btn:hover {
+  color: var(--primary);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 500px) {
+  .register-popup {
+    padding: 42px 30px 36px;
+    border-radius: 18px;
+  }
+
+  .register-popup h2 {
+    font-size: 24px;
+  }
+
+  .input {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+}

@@ -1,0 +1,89 @@
+.blog {
+  padding: 4rem 1rem !important;
+}
+
+.blog .blog-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #222;
+}
+
+/* ✅ Fixed 3 columns layout even if fewer posts */
+.blog .blog-grid.fixed-three {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.blog .blog-card {
+  flex: 0 0 calc(33.333% - 2rem);
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.blog .blog-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ✅ Ensure image ratio consistent */
+.blog .blog-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.blog .blog-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.blog .blog-excerpt {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  min-height: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.blog .blog-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog .blog-title:hover {
+  color: #d7b600;
+}
+
+.blog .blog-author {
+  font-size: 0.85rem;
+  color: #999;
+  margin-top: auto;
+}
+
+/* ✅ Responsive */
+@media (max-width: 992px) {
+  .blog .blog-card {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .blog .blog-card {
+    flex: 0 0 100%;
+  }
+}

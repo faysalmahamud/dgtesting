@@ -1,0 +1,33 @@
+# Dependencies
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build artifacts
+/dist
+/build
+/out
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor and OS specific files
+.DS_Store
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.idea/
+
+# Test results
+/coverage
+
+# Other common files to ignore
+*.log
+*.tmp
+*.swp

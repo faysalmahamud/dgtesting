@@ -1,0 +1,1 @@
+export { ShortBanner } from "./ShortBanner";

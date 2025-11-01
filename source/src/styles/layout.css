@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&display=swap');
+
+/* Oregon LDO font */
+@font-face {
+  font-family: 'Oregon LDO';
+  src: url('./fonts/OregonLDO-Regular.woff2') format('woff2'),
+       url('./fonts/OregonLDO-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* -------------------------
+   BASE
+------------------------- */
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+body {
+  font-family: 'Jost', system-ui;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text);
+  /*background: var(--site-bg);*/
+}
+
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* -------------------------
+   CONTAINER
+------------------------- */
+.container {
+  max-width: var(--container-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}

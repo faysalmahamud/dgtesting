@@ -1,0 +1,140 @@
+.our-store {
+  padding: 60px 0 !important;
+}
+
+.our-store .store-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.our-store .store-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1c144f;
+}
+
+.our-store .store-tabs {
+  display: flex;
+  gap: 24px;
+}
+
+.our-store .tab {
+  font-size: 18px;
+  color: #8c8c8c;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.our-store .tab.active {
+  color: #1c144f;
+  font-weight: 600;
+}
+
+.our-store .tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #f4c700;
+}
+
+/* Product Grid */
+.our-store .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.our-store .product-card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.our-store .product-card:hover {
+  box-shadow: 0 0 15px rgba(125, 84, 255, 0.4);
+}
+
+/* Hover icons */
+.our-store .product-actions {
+  position: absolute;
+  top: 30%;
+  left: -50px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.our-store .product-card:hover .product-actions {
+  left: 10px;
+  opacity: 1;
+}
+
+.our-store .action-btn {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.our-store .action-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+/* Product image */
+.our-store .product-img img {
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.our-store .product-card:hover .product-img img {
+  transform: scale(1.05);
+}
+
+.our-store .product-title {
+  margin-top: 12px;
+  font-weight: 500;
+  color: #1c144f;
+}
+
+.our-store .product-price {
+  color: #f4c700;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.our-store .product-review {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: #777;
+  font-size: 14px;
+}
+
+.our-store .stars {
+  display: flex;
+  gap: 2px;
+}
+
+.our-store .star {
+  width: 14px;
+  height: 14px;
+}

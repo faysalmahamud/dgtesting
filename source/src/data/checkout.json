@@ -1,0 +1,27 @@
+{
+  "billing": {
+    "firstName": "",
+    "lastName": "",
+    "companyName": "",
+    "streetAddress": "",
+    "apartment": "",
+    "city": "",
+    "phone": "",
+    "email": "",
+    "saveInfo": true
+  },
+  "orderSummary": {
+    "discount": 0,
+    "shipping": 5.0,
+    "subtotal": 48.9,
+    "total": 53.9
+  },
+  "paymentMethods": [
+    { "id": "bank", "label": "Bank", "type": "radio", "selected": false },
+    { "id": "bkash", "label": "Bkash", "logo": "https://c.animaapp.com/6kMmyGX4/img/image-32-1@2x.png" },
+    { "id": "visa", "label": "Visa", "logo": "https://c.animaapp.com/6kMmyGX4/img/image-30-1@2x.png" },
+    { "id": "mastercard", "label": "Mastercard", "logo": "https://c.animaapp.com/6kMmyGX4/img/image-31-1@2x.png" },
+    { "id": "nagad", "label": "Nagad", "logo": "https://c.animaapp.com/6kMmyGX4/img/image-33-1@2x.png" },
+    { "id": "cod", "label": "Cash on Delivery", "type": "radio", "selected": true }
+  ]
+}

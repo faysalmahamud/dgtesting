@@ -1,0 +1,1 @@
+export { VuesaxBulkArrow } from "./VuesaxBulkArrow";

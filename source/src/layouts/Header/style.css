@@ -1,0 +1,494 @@
+/* -------------------------
+   TOP HEADER
+------------------------- */
+.dg-header .top-header {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  background: var(--topbar-bg);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  font-family: 'Oregon LDO','Jost',sans-serif;
+  font-size: 16px;
+  color: var(--color-text);
+  z-index: 110;
+}
+.dg-header .top-header .container {
+  /* display: flex; */  /* ❌ removed */
+  /* align-items: center; */  /* ❌ removed */
+  justify-content: space-between;
+  padding: 0 40px;
+  /* max-width: var(--topbar-max); */ /* optional */
+}
+.dg-header .top-left { display: flex; align-items: center; gap: 12px; flex: 1; }
+.dg-header .top-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: flex-end;
+}
+
+.dg-header .promo-slider { display: flex; align-items: center; gap: 8px; }
+.dg-header .promo-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dg-header .shop-now { color: var(--primary); font-weight: 600; text-decoration: none; }
+.dg-header .shop-now:hover { color: #b99f14; }
+
+/* -------------------------
+   NAVBAR
+------------------------- */
+.dg-header .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: var(--site-bg);
+  transition: box-shadow var(--transition-fast);
+}
+.dg-header .navbar.scrolled { box-shadow: var(--shadow-subtle); }
+
+.dg-header .nav-inner {
+  display: grid;
+  grid-template-columns: 220px 1fr 420px;
+  align-items: center;
+  padding: 0px 1rem;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1500;
+}
+
+/* -------------------------
+   LEFT (Hamburger + Logo)
+------------------------- */
+.dg-header .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dg-header .logo-img {
+  height: var(--logo-height);
+  object-fit: contain;
+}
+.dg-header .hamburger-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2100;
+}
+.dg-header .burger-icon {
+  width: 32px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.dg-header .burger-icon span {
+  height: 3px;
+  width: 100%;
+  border-radius: 3px;
+  background: #292B49;
+}
+
+/* Hamburger dropdown menu */
+.dg-header .dropdown-menu {
+  position: absolute;
+  top: 130%;
+  left: 0;
+  width: 260px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+  border: 1px solid rgba(0,0,0,0.05);
+  padding: 12px 0;
+  z-index: 2000;
+  display: none;
+}
+.dg-header .dropdown-menu.open { display: block; }
+.dg-header .dropdown-menu ul { list-style: none; margin: 0; padding: 0; }
+.dg-header .dropdown-menu li a {
+  display: block;
+  padding: 10px 16px;
+  color: #333;
+  font-family: 'Oregon LDO','Jost',sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+}
+.dg-header .dropdown-menu li a:hover {
+  background: rgba(0,0,0,0.04);
+  color: var(--primary);
+}
+.dg-header .dropdown-menu .submenu {
+  padding-left: 16px;
+  border-left: 1px solid rgba(0,0,0,0.05);
+  margin-top: 4px;
+}
+
+/* -------------------------
+   CENTER (Main Nav)
+------------------------- */
+.dg-header .nav-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dg-header .menu {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1550;
+}
+.dg-header .menu li { position: relative; }
+.dg-header .nav-link {
+  text-decoration: none;
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+.dg-header .nav-link:hover, .dg-header .nav-link.active { color: var(--primary); }
+
+/* Nav dropdown (clickable) */
+.dg-header .menu li .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 0;
+  min-width: 180px;
+  box-shadow: var(--shadow-strong);
+  display: none;
+  z-index: 2000;
+}
+.dg-header .menu li:hover > .dropdown-menu,
+.dg-header .menu li:focus-within > .dropdown-menu {
+  display: block;
+}
+.dg-header .menu li .dropdown-menu li a {
+  display: block;
+  padding: 8px 14px;
+  color: #333;
+}
+.dg-header .menu li .dropdown-menu li a:hover {
+  color: var(--primary);
+  background: rgba(0,0,0,0.03);
+}
+
+/* -------------------------
+   RIGHT (Search + Icons)
+------------------------- */
+.dg-header .nav-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  z-index: 1550;
+}
+.dg-header .search {
+  position: relative;
+  max-width: 330px;
+  width: 100%;
+}
+.dg-header .search-input {
+  width: 100%;
+  padding: 10px 38px 10px 12px;
+  border: 1px solid var(--search-border);
+  border-radius: 8px;
+}
+.dg-header .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+}
+
+/* -------------------------
+   HERO / SLIDER
+------------------------- */
+.dg-header .home-slider-wrapper {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+.dg-header .home-slider-item {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.dg-header .slider-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.dg-header .slider-content {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: calc(220px + 20px);
+  max-width: 650px;
+  text-align: left;
+}
+.dg-header .slider-title {
+  font-size: 4.8rem;
+  margin: 0 0 14px;
+  font-weight: 800;
+  color: var(--color-text);
+}
+.dg-header .slider-subtitle { font-size: 1.125rem; color: #666; margin-bottom: 18px; }
+.dg-header .slider-btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #111;
+  padding: 12px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(216,189,24,0.06);
+}
+
+/* -------------------------
+   RESPONSIVE
+------------------------- */
+@media (max-width: 1100px) {
+  .dg-header .nav-inner { grid-template-columns: 180px 1fr 360px; }
+  .dg-header .slider-content { left: calc(180px + 20px); }
+  .dg-header .slider-title { font-size: 3.4rem; }
+}
+@media (max-width: 992px) {
+  .dg-header .menu { display: none; }
+  .dg-header .search { display: none; }
+  .dg-header .slider-content { left: 40px; }
+}
+@media (max-width: 768px) {
+  .dg-header .slider-title { font-size: 2.4rem; }
+  .dg-header .slider-content { left: 24px; }
+}
+
+/* -------------------------
+   UTILITIES
+------------------------- */
+.dg-header a { color: inherit; }
+.dg-header button { font-family: inherit; }
+.dg-header .hidden { display: none !important; }
+  
+/* === Top Banner Section (Inner Pages) === */
+
+.dg-header .top-banner {
+  background: #d4dce5; /* matches screenshot’s soft blue-gray */
+  padding: 100px 0 80px;
+  text-align: left;
+  width: 100%;
+  position: relative;
+}
+
+.dg-header .top-banner-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Title */
+.dg-header .top-title {
+  font-size: 58px;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-bottom: 12px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Breadcrumb */
+.dg-header .breadcrumb {
+  font-size: 16px;
+  color: #4f4f66;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dg-header .breadcrumb a {
+  color: #4f4f66;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dg-header .breadcrumb a:hover {
+  color: #000;
+}
+
+.dg-header .breadcrumb strong {
+  color: #1f1f1f;
+  font-weight: 600;
+}
+
+/* Optional breadcrumb icon */
+.dg-header .breadcrumb svg,
+.dg-header .breadcrumb img {
+  margin-right: 6px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .dg-header .top-banner {
+    padding: 60px 0;
+    text-align: center;
+  }
+
+  .dg-header .top-banner-inner {
+    align-items: center;
+  }
+
+  .dg-header .top-title {
+    font-size: 40px;
+  }
+
+  .dg-header .breadcrumb {
+    font-size: 14px;
+  }
+}
+
+.dg-header .logo-link {
+  display: inline-block;
+}
+
+.dg-header .logo-img {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dg-header .logo-img:hover {
+  transform: scale(1.03);
+}
+
+header .search form {
+  gap: 0px;
+}
+
+/* Phone icon + link */
+.dg-header .top-header .phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dg-header .top-header .phone .phone-svg {
+  opacity: 0.9;
+}
+.dg-header .top-header .phone a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Profile icon look (circle, subtle ring like your screenshot) */
+.dg-header .user-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #e9eaec;
+  border: 1px solid #d0d3d8;
+  padding: 6px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+}
+.dg-header .user-avatar {
+  object-fit: cover;
+  background: #e9eaec;
+}
+
+/* Ensure header icons align nicely */
+.dg-header .nav-right .icon-wrap img,
+.dg-header .user-icon {
+  vertical-align: middle;
+}
+
+/* Badges (keep your existing behavior; shown only when > 0) */
+.dg-header .icon-wrap {
+  position: relative;
+}
+.dg-header .icon-wrap .badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 6px;
+  line-height: 18px;
+  font-size: 12px;
+  text-align: center;
+  border-radius: 9px;
+  background: #ff4d4f;
+  color: #fff;
+}
+
+/* Dropdown container + elevation */
+.dg-header .user-menu-container {
+  position: relative;
+}
+.dg-header .user-menu-container .user-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 220px;
+  background: #2b2b2e;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.28);
+  padding: 10px 0;
+  z-index: 10000;
+}
+
+/* Dropdown header */
+.dg-header .user-dropdown .dropdown-header {
+  padding: 10px 16px 8px 16px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  font-size: 14px;
+  opacity: .95;
+}
+
+/* Dropdown items with left icons */
+.dg-header .user-dropdown .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background .15s ease;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.dg-header .user-dropdown .dropdown-item:last-child {
+  border-bottom: 0;
+}
+.dg-header .user-dropdown .dropdown-item:hover {
+  background: rgba(255,255,255,.06);
+}
+
+/* Inline SVG icons in dropdown */
+.dg-header .user-dropdown .dropdown-item .ico {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.dg-header .user-dropdown .dropdown-item .ico svg {
+  width: 18px;
+  height: 18px;
+  fill: #d1d5db;
+}
+
+/* Logout button styled like links */
+.dg-header .user-dropdown .logout-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  padding: 12px 16px;
+  cursor: pointer;
+}

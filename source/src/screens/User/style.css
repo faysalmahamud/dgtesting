@@ -1,0 +1,628 @@
+/* Layout container */
+.user-account-section {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.user-account-section .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Wrapper */
+.user-account-section .account-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Sidebar */
+.user-account-section .account-sidebar {
+  flex: 0 0 260px;
+  background: #fafafa;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.user-account-section .greeting {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.user-account-section .sidebar-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+}
+
+.user-account-section .account-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-account-section .account-sidebar li {
+  color: #444;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.user-account-section .account-sidebar li:hover {
+  color: #d4a200;
+}
+
+.user-account-section .account-sidebar li.active {
+  color: #d4a200;
+  font-weight: 600;
+}
+
+/* Main content */
+.user-account-section .account-content {
+  flex: 1;
+}
+
+.user-account-section .profile-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
+  padding: 30px;
+}
+
+.user-account-section .card-header {
+  margin-bottom: 25px;
+}
+
+.user-account-section .card-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Form layout */
+.user-account-section .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.user-account-section .form-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-account-section .form-row label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.user-account-section .form-row input {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.user-account-section .form-row input:focus {
+  border-color: #d4a200;
+}
+
+/* Password section */
+.user-account-section .password-section {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-account-section .password-section h4 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Button */
+.user-account-section .form-footer {
+  margin-top: 25px;
+}
+
+.user-account-section .save-btn {
+  background-color: #d4a200;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.user-account-section .save-btn:hover {
+  background-color: #b68e00;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .user-account-section .account-wrapper {
+    flex-direction: column;
+  }
+
+  .user-account-section .account-sidebar {
+    flex: 1 1 100%;
+  }
+
+  .user-account-section .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-account-section .profile-card {
+    margin-top: 20px;
+  }
+}
+
+.user-account-section .user-loading {
+  text-align: center;
+  padding: 80px 0;
+  font-size: 18px;
+  color: #555;
+}
+
+
+.user-account-section .account-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Sidebar */
+.user-account-section .account-sidebar {
+  flex: 0 0 260px;
+  background: #fafafa;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.user-account-section .greeting {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user-account-section .sidebar-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 10px;
+}
+
+.user-account-section .account-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-account-section .account-sidebar li {
+  color: #555;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.user-account-section .account-sidebar li:hover {
+  color: #d4a200;
+  transform: translateX(4px);
+}
+
+.user-account-section .account-sidebar li.active {
+  color: #d4a200;
+  font-weight: 600;
+}
+
+/* Main Content */
+.user-account-section .account-content {
+  flex: 1;
+}
+
+.user-account-section .profile-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
+  padding: 35px;
+}
+
+.user-account-section .card-header h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 20px;
+  color: #222;
+}
+
+.user-account-section .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.user-account-section .form-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-account-section .form-row label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.user-account-section .form-row input {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.user-account-section .form-row input:focus {
+  border-color: #d4a200;
+}
+
+/* Password Section */
+.user-account-section .password-card {
+  margin-top: 30px;
+  padding: 25px;
+  background: #fafafa;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.user-account-section .password-card h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.user-account-section .password-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Button */
+.user-account-section .form-footer {
+  margin-top: 25px;
+}
+
+.user-account-section .save-btn {
+  background-color: #d4a200;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.user-account-section .save-btn:hover {
+  background-color: #b68e00;
+}
+
+.user-account-section .save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .user-account-section .account-wrapper {
+    flex-direction: column;
+  }
+
+  .user-account-section .account-sidebar {
+    width: 100%;
+  }
+
+  .user-account-section .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-account-section .profile-card {
+    margin-top: 20px;
+  }
+}
+
+.user-account-section .address-book-wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.user-account-section .address-list {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.user-account-section .address-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.2s ease-in-out;
+}
+
+.user-account-section .address-card.default {
+  border-color: #f4b400;
+  background: #fffbea;
+}
+
+.user-account-section .address-actions button {
+  margin-left: 8px;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.user-account-section .edit-btn {
+  background: #ffc107;
+  color: #000;
+}
+
+.user-account-section .delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+
+.user-account-section .address-form {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.user-account-section .form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.user-account-section .form-footer {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.user-account-section .save-btn {
+  background: #d4a017;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.user-account-section .cancel-btn {
+  background: #999;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.user-account-section .wishlist-wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.user-account-section .wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user-account-section .add-btn {
+  background: #007bff;
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.user-account-section .wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.user-account-section .wishlist-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+}
+
+.user-account-section .wishlist-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-account-section .img-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.user-account-section .info {
+  margin-top: 10px;
+}
+
+.user-account-section .price {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.user-account-section .remove-btn {
+  background: #dc3545;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.user-account-section .empty {
+  text-align: center;
+  color: #777;
+}
+
+.user-account-section .wishlist-wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.user-account-section .wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user-account-section .wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.user-account-section .wishlist-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fafafa;
+  text-align: center;
+  transition: box-shadow 0.2s ease;
+}
+
+.user-account-section .wishlist-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.user-account-section .img-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.user-account-section .info h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.user-account-section .price {
+  color: #28a745;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.user-account-section .wishlist-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.user-account-section .view-btn {
+  background: #007bff;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.user-account-section .remove-btn {
+  background: #dc3545;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.user-account-section .empty {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+
+.user-account-section .orders-wrapper {
+  background: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.05);
+}
+
+.user-account-section .orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-account-section .orders-table th,
+.user-account-section .orders-table td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.user-account-section .orders-table th {
+  text-transform: uppercase;
+  color: #666;
+  font-weight: 600;
+}
+
+.user-account-section .status.processing { color: #007bff; }
+.user-account-section .status.completed { color: #28a745; }
+.user-account-section .status.cancelled { color: #dc3545; }
+
+.user-account-section .view-btn,
+.user-account-section .cancel-btn {
+  background: #333;
+  color: #fff;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.user-account-section .view-btn:hover,
+.user-account-section .cancel-btn:hover {
+  background: #000;
+}
+
+.user-account-section .empty {
+  text-align: center;
+  color: #777;
+  margin: 20px 0;
+}

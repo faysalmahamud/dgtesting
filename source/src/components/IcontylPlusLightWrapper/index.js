@@ -1,0 +1,1 @@
+export { IcontylPlusLightWrapper } from "./IcontylPlusLightWrapper";
